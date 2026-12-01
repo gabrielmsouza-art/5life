@@ -23,8 +23,8 @@ Instituição: SENAI
 Integrantes:
 
 
-* Gabriel Mendes - Dev deploy
-* Arthur Cesar - Scrum Master
+* Gabriel Mendes - Scrum Master
+* Arthur Cesar - Dev. Deploy
 * Graziela Santos - Product Owner
 * Camila Ribeiro - Documentadora
 * Gabrielle Luize Borges - Apresentadora 
