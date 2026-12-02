@@ -1,8 +1,13 @@
 /* ===== CORES E FONTES DA MARCA (identidade visual) ===== */
 :root {
-  --laranja: #f57c00; 
+  --laranja: #b85600; 
   --branco: #ffffff;
   --preto: #000000;
+  --roxo: #b85600;
+  --verde: #8f4300;
+  --creme: #f5f5f5;
+  --texto: #222222;
+  --erro: #d32f2f;
   --fonte: Arial, Helvetica, sans-serif;
 }
 * {
@@ -77,8 +82,8 @@ img {
 .inicio {
   padding: 56px 16px;
   text-align: center;
-  background: var(--roxo); 
-  color: var(--roxo); }
+  background: var(--creme); 
+  color: var(--texto); }
 
 .inicio h1 {
   margin: 0 0 16px;
